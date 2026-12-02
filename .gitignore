@@ -1,0 +1,17 @@
+# Build output
+build/
+.gradle/
+.cxx/
+*.apk
+*.aab
+
+# Local config
+local.properties
+*.jks
+*.keystore
+
+# IDE / AndroidIDE
+.idea/
+*.iml
+.acside/
+.DS_Store
